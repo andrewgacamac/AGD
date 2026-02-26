@@ -1,0 +1,760 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0A0E1A">
+  <title>AGD Analytics — Intelligent IT Solutions</title>
+  <meta name="description"
+    content="AGD Analytics partners with startups, healthcare organizations, and enterprises to design, build, and evolve AI-powered and enterprise IT solutions.">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="AGD Analytics CORP.">
+  <meta property="og:description" content="Enterprise IT. AI. Built to Scale.">
+  <meta property="og:image" content="/assets/og-preview.jpg">
+  <meta property="og:type" content="website">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&family=Space+Grotesk:wght@700&display=swap"
+    rel="stylesheet">
+
+  <!-- Icons & Styles -->
+  <link rel="icon" href="/assets/agd-logo-mark.jpg" type="image/x-icon">
+  <link rel="apple-touch-icon" href="/assets/agd-logo-mark.jpg">
+  <link rel="stylesheet" href="/src/style.css">
+
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js" defer></script>
+</head>
+
+<body>
+
+  <!-- Navigation -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a class="nav-logo" href="/">
+        <img src="/assets/agd-logo-mark.jpg" width="32" height="32" alt="AGD Analytics">
+        <span class="font-heading">AGD Analytics</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#services">What We Do</a></li>
+        <li><a href="#ai-spotlight">AI & ML</a></li>
+        <li><a href="#industries">Industries</a></li>
+        <li><a href="#team">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a href="#contact" class="btn btn-primary nav-cta">Let's Talk</a>
+      <button class="nav-hamburger" id="nav-toggle" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+    <button class="mobile-menu-close" id="mobile-close" aria-label="Close menu">✕</button>
+    <nav style="display:flex; flex-direction:column; gap:16px;">
+      <a href="#services" class="mobile-nav-link font-heading">What We Do</a>
+      <a href="#ai-spotlight" class="mobile-nav-link font-heading">AI & ML</a>
+      <a href="#industries" class="mobile-nav-link font-heading">Industries</a>
+      <a href="#team" class="mobile-nav-link font-heading">About</a>
+      <a href="#projects" class="mobile-nav-link font-heading">Projects</a>
+      <a href="#contact" class="mobile-nav-link font-heading">Contact</a>
+      <a href="#contact" class="btn btn-primary" style="margin-top:24px; width:100%; text-align:center;">Let's Talk</a>
+    </nav>
+  </div>
+
+  <!-- Hero -->
+  <section id="hero">
+    <div id="particles-bg"></div>
+    <div class="hero-inner">
+      <div class="hero-content animate-on-scroll">
+        <p class="eyebrow">ENTERPRISE IT · AI · GENERATIVE INTELLIGENCE</p>
+        <h1>We Build <span class="highlight">Intelligent</span> Technology<br>That Scales Your Business.</h1>
+        <p class="hero-sub">From enterprise architecture and systems integration to AI-powered products and machine
+          learning solutions — AGD Analytics partners with startups, healthcare organizations, and enterprises to
+          design, build,
+          and evolve the technology that drives them forward.</p>
+        <div class="hero-ctas">
+          <a href="#contact" class="btn btn-primary">Start a Project</a>
+          <a href="#ai-spotlight" class="btn btn-ghost-cyan">Explore AI Solutions</a>
+        </div>
+        <div class="hero-badges">
+          <span class="badge">24+ Years Experience</span>
+          <span class="badge">Generative AI & ML</span>
+          <span class="badge">Enterprise Architecture</span>
+          <span class="badge">Healthcare · Transit · Aviation</span>
+        </div>
+      </div>
+      <div class="hero-image animate-on-scroll">
+        <img src="/assets/hero-main.jpg" alt="AGD Analytics Solutions Architect" loading="eager">
+      </div>
+    </div>
+  </section>
+
+  <!-- Marquee -->
+  <div id="marquee">
+    <div class="marquee-track">
+      <!-- Group 1 -->
+      <span class="marquee-tag filled">Generative AI</span>
+      <span class="marquee-tag outline">Machine Learning</span>
+      <span class="marquee-tag filled">Deep Learning</span>
+      <span class="marquee-tag outline">Neural Networks</span>
+      <span class="marquee-tag filled">LLM Integration</span>
+      <span class="marquee-tag outline">Predictive Analytics</span>
+      <span class="marquee-tag filled">NLP</span>
+      <span class="marquee-tag outline">Computer Vision</span>
+      <span class="marquee-tag filled">Azure AI</span>
+      <span class="marquee-tag outline">Data Science</span>
+      <span class="marquee-tag filled">RAG Architecture</span>
+      <span class="marquee-tag outline">AI-Powered Products</span>
+      <span class="marquee-tag filled">Python & TensorFlow</span>
+      <span class="marquee-tag outline">Time Series Forecasting</span>
+      <span class="marquee-tag filled">Anomaly Detection</span>
+      <span class="marquee-tag outline">Enterprise AI Strategy</span>
+      <!-- Group 2 for loop -->
+      <span class="marquee-tag filled">Generative AI</span>
+      <span class="marquee-tag outline">Machine Learning</span>
+      <span class="marquee-tag filled">Deep Learning</span>
+      <span class="marquee-tag outline">Neural Networks</span>
+      <span class="marquee-tag filled">LLM Integration</span>
+      <span class="marquee-tag outline">Predictive Analytics</span>
+      <span class="marquee-tag filled">NLP</span>
+      <span class="marquee-tag outline">Computer Vision</span>
+      <span class="marquee-tag filled">Azure AI</span>
+      <span class="marquee-tag outline">Data Science</span>
+      <span class="marquee-tag filled">RAG Architecture</span>
+      <span class="marquee-tag outline">AI-Powered Products</span>
+      <span class="marquee-tag filled">Python & TensorFlow</span>
+      <span class="marquee-tag outline">Time Series Forecasting</span>
+      <span class="marquee-tag filled">Anomaly Detection</span>
+      <span class="marquee-tag outline">Enterprise AI Strategy</span>
+    </div>
+  </div>
+
+  <!-- Services -->
+  <section id="services" class="main-pad">
+    <div class="section-inner">
+      <div class="section-header animate-on-scroll">
+        <p class="eyebrow">WHAT WE DO</p>
+        <h2>What We Do</h2>
+        <p class="subtext">From AI strategy to enterprise architecture to full product delivery — we cover it all.</p>
+      </div>
+
+      <div class="services-grid">
+        <div class="card-base service-card service-card--ai animate-on-scroll">
+          <div class="card-icon card-icon--cyan">
+            <i data-lucide="brain"></i>
+          </div>
+          <div>
+            <h3>Intelligence, Built In</h3>
+            <p>We design and build AI-powered solutions — from generative AI integrations and LLM-powered products to
+              machine learning pipelines and predictive analytics. Real AI, grounded in your data and your domain.</p>
+            <div class="tags">
+              <span class="tag">Generative AI</span>
+              <span class="tag">Machine Learning</span>
+              <span class="tag">LLM Integration</span>
+              <span class="tag">Predictive Analytics</span>
+              <span class="tag">Deep Learning</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="services-sub-grid">
+        <div class="card-base service-card animate-on-scroll">
+          <div class="card-icon card-icon--blue">
+            <i data-lucide="network"></i>
+          </div>
+          <h3>Strategy That Scales</h3>
+          <p>We assess your current technology landscape and design a roadmap that aligns with your business goals —
+            whether you're building from scratch or modernizing a legacy system.</p>
+          <div class="tags">
+            <span class="tag">TOGAF</span>
+            <span class="tag">Enterprise Architecture</span>
+            <span class="tag">Cloud Strategy</span>
+            <span class="tag">Roadmapping</span>
+          </div>
+        </div>
+
+        <div class="card-base service-card animate-on-scroll">
+          <div class="card-icon card-icon--blue">
+            <i data-lucide="layers"></i>
+          </div>
+          <h3>Your Product, Built Right</h3>
+          <p>We take your idea from concept to production — designing and developing robust, scalable digital products
+            tailored to your users and your business model.</p>
+          <div class="tags">
+            <span class="tag">Full Stack Development</span>
+            <span class="tag">Cloud Native</span>
+            <span class="tag">API Design</span>
+            <span class="tag">Agile Delivery</span>
+          </div>
+        </div>
+
+        <div class="card-base service-card animate-on-scroll">
+          <div class="card-icon card-icon--blue">
+            <i data-lucide="link"></i>
+          </div>
+          <h3>Connected Systems, Zero Friction</h3>
+          <p>We integrate your enterprise systems — cloud, on-premise, and third-party — into a seamless, secure, and
+            maintainable architecture.</p>
+          <div class="tags">
+            <span class="tag">REST / SOA / ESB</span>
+            <span class="tag">Azure & AWS</span>
+            <span class="tag">HL7 & DICOM</span>
+            <span class="tag">Data Pipelines</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Service Deep-Dives -->
+  <section id="service-deepdives">
+
+    <!-- AI -->
+    <div class="deepdive-panel deepdive-panel--left deepdive-panel--ai">
+      <div class="deepdive-image animate-on-scroll">
+        <img src="/assets/service-ai-machine-learning.png" alt="AI Architecture" loading="lazy">
+      </div>
+      <div class="deepdive-content animate-on-scroll">
+        <p class="eyebrow">AI & GENERATIVE INTELLIGENCE</p>
+        <h2>Your Business, Powered by AI</h2>
+        <p class="body-text">AGD Analytics brings genuine machine learning and generative AI expertise — grounded in
+          mathematics,
+          data science, and real-world enterprise architecture. We don't bolt AI on as an afterthought. We design it
+          into the core of your product or workflow from the start.</p>
+        <ul class="deepdive-list">
+          <li>Generative AI strategy and LLM integration (OpenAI, Azure AI, custom models)</li>
+          <li>RAG (Retrieval-Augmented Generation) architecture for enterprise knowledge systems</li>
+          <li>Machine learning model design, training, and deployment</li>
+          <li>Predictive analytics and time series forecasting</li>
+          <li>Natural Language Processing (NLP) and intelligent document processing</li>
+          <li>AI-powered dashboards and decision support tools</li>
+          <li>Deep learning and neural network design (Python, TensorFlow, PyTorch)</li>
+          <li>Financial, operational, and clinical data intelligence</li>
+        </ul>
+        <a href="#contact" class="btn btn-primary">Explore AI Solutions →</a>
+        <p class="credential-note">Led by an M.Sc. in Computational Physics & Mathematics — with deep learning and data
+          science expertise applied to real enterprise problems.</p>
+      </div>
+    </div>
+
+    <!-- Consulting -->
+    <div class="deepdive-panel deepdive-panel--right">
+      <div class="deepdive-image animate-on-scroll">
+        <img src="/assets/service-it-consulting-architecture.png" alt="IT Consulting" loading="lazy">
+      </div>
+      <div class="deepdive-content animate-on-scroll">
+        <p class="eyebrow">CONSULTING & ARCHITECTURE</p>
+        <h2>We Speak Both Business and Technology</h2>
+        <p class="body-text">With over 24 years of experience across healthcare, transit, and aviation, AGD Analytics
+          brings
+          enterprise-grade architectural thinking to organizations of any size. We help you make the right technology
+          choices before writing a single line of code.</p>
+        <ul class="deepdive-list">
+          <li>Current-state assessment and gap analysis</li>
+          <li>Target architecture design (TOGAF / Zachman)</li>
+          <li>Cloud strategy (Azure, AWS)</li>
+          <li>Security and compliance architecture</li>
+          <li>Vendor evaluation and RFP support</li>
+        </ul>
+        <a href="#contact" class="btn btn-primary">Book a Consultation →</a>
+      </div>
+    </div>
+
+    <!-- Product Build -->
+    <div class="deepdive-panel deepdive-panel--left">
+      <div class="deepdive-image animate-on-scroll">
+        <img src="/assets/service-product-design-build.png" alt="Product Development" loading="lazy">
+      </div>
+      <div class="deepdive-content animate-on-scroll">
+        <p class="eyebrow">PRODUCT DEVELOPMENT</p>
+        <h2>From Idea to Production-Ready Product</h2>
+        <p class="body-text">Whether you're a startup with a bold idea or an enterprise needing a new internal tool, AGD
+          Analytics
+          has the engineering depth to design and deliver it. We work in agile cycles, keep you in the loop, and build
+          for the long run.</p>
+        <ul class="deepdive-list">
+          <li>Full-stack web and mobile development</li>
+          <li>API and microservices architecture</li>
+          <li>Database design and data modelling</li>
+          <li>Cloud-native deployment (Azure, AWS)</li>
+          <li>Ongoing maintenance and support</li>
+        </ul>
+        <a href="#contact" class="btn btn-primary">Tell Us About Your Product →</a>
+      </div>
+    </div>
+
+    <!-- Integration -->
+    <div class="deepdive-panel deepdive-panel--right">
+      <div class="deepdive-image animate-on-scroll">
+        <img src="/assets/service-systems-integration.png" alt="Systems Integration" loading="lazy">
+      </div>
+      <div class="deepdive-content animate-on-scroll">
+        <p class="eyebrow">SYSTEMS INTEGRATION</p>
+        <h2>Your Systems, Finally Talking to Each Other</h2>
+        <p class="body-text">Siloed systems cost time and money. AGD Analytics specializes in connecting complex,
+          heterogeneous
+          enterprise environments — from HL7 healthcare integrations to cloud-to-on-premise data pipelines — into a
+          unified, reliable architecture.</p>
+        <ul class="deepdive-list">
+          <li>Enterprise Service Bus (ESB) and SOA design</li>
+          <li>HL7, DICOM, and clinical system integration</li>
+          <li>Real-time data pipelines and ETL</li>
+          <li>Identity and Access Management (IAM)</li>
+          <li>IoT and sensor data integration</li>
+        </ul>
+        <a href="#contact" class="btn btn-primary">Discuss Your Integration →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- AI Spotlight -->
+  <section id="ai-spotlight">
+    <div class="ai-spotlight-bg">
+      <img src="/assets/ai-spotlight-section-bg.png" alt="" loading="lazy">
+    </div>
+    <div class="section-inner" style="position:relative; z-index:1">
+      <div class="section-header animate-on-scroll">
+        <p class="eyebrow">AI & MACHINE LEARNING</p>
+        <h2>Generative AI Is Changing Everything.<br>Is Your Business Ready?</h2>
+        <p class="subtext" style="max-width: 750px; margin: 0 auto;">AGD Analytics helps organizations move beyond the
+          AI hype —
+          designing and implementing real, production-grade AI systems that deliver measurable value. From LLM-powered
+          enterprise tools to machine learning models trained on your data, we bring both the mathematical depth and the
+          enterprise architecture expertise to do it right.</p>
+      </div>
+
+      <div class="ai-features-grid animate-on-scroll">
+        <!-- Col 1 -->
+        <div class="ai-feature-card">
+          <div class="card-icon card-icon--cyan">
+            <i data-lucide="message-square-code"></i>
+          </div>
+          <h3>Generative AI for the Enterprise</h3>
+          <p>We design and integrate LLM-powered tools — intelligent chatbots, document Q&A systems, code assistants,
+            and knowledge retrieval platforms — built on your data, secured within your infrastructure.</p>
+          <div class="tags">
+            <span class="tag">GPT / Azure</span>
+            <span class="tag">RAG</span>
+            <span class="tag">LangChain</span>
+            <span class="tag">Enterprise Chatbots</span>
+          </div>
+        </div>
+
+        <!-- Col 2 -->
+        <div class="ai-feature-card">
+          <div class="card-icon card-icon--blue">
+            <i data-lucide="trending-up"></i>
+          </div>
+          <h3>Predictive Intelligence</h3>
+          <p>From financial forecasting and anomaly detection to clinical outcome prediction and operational
+            optimization — we design ML pipelines that turn your historical data into forward-looking insight.</p>
+          <div class="tags">
+            <span class="tag">Python</span>
+            <span class="tag">TensorFlow</span>
+            <span class="tag">Time Series</span>
+            <span class="tag">Regression</span>
+            <span class="tag">Classification</span>
+          </div>
+        </div>
+
+        <!-- Col 3 -->
+        <div class="ai-feature-card">
+          <div class="card-icon" style="background: rgba(0, 102, 255, 0.12); color: #00AACC;">
+            <i data-lucide="pie-chart"></i>
+          </div>
+          <h3>Data That Tells a Story</h3>
+          <p>Raw data is not insight. We build analytics layers, executive dashboards, and intelligent reporting systems
+            that surface what matters — when it matters — to the people who need to act on it.</p>
+          <div class="tags">
+            <span class="tag">Predictive Dashboards</span>
+            <span class="tag">Azure Data Factory</span>
+            <span class="tag">Power BI</span>
+            <span class="tag">Statistical Analysis</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="ai-cta-strip animate-on-scroll">
+        <p>"Let AGD Analytics assess your AI readiness and design a roadmap to get there."</p>
+        <a href="#contact" class="btn btn-cyan">Book an AI Consultation →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Industries -->
+  <section id="industries" class="main-pad">
+    <div class="section-inner">
+      <div class="section-header animate-on-scroll">
+        <p class="eyebrow">BUILT FOR YOUR INDUSTRY</p>
+        <h2>Built for Your Industry</h2>
+        <p class="subtext">Deep domain expertise where it matters most.</p>
+      </div>
+
+      <div class="industry-grid">
+        <!-- 1 -->
+        <div class="industry-card animate-on-scroll">
+          <div class="industry-icon"><i data-lucide="heart-pulse"></i></div>
+          <h3>Healthcare IT</h3>
+          <p>From LIS and RIS upgrades to PACS integration and clinical system architecture — we understand the
+            complexity and compliance requirements of healthcare technology.</p>
+          <div class="tags" style="justify-content: center; display: flex; flex-wrap: wrap; gap: 8px;">
+            <span class="tag">HL7</span> <span class="tag">DICOM</span> <span class="tag">PACS</span> <span
+              class="tag">Clinical Systems</span>
+          </div>
+        </div>
+        <!-- 2 -->
+        <div class="industry-card animate-on-scroll">
+          <div class="industry-icon"><i data-lucide="rocket"></i></div>
+          <h3>Startups</h3>
+          <p>Move fast without breaking things. We help startups design scalable foundations from day one, so your
+            architecture grows with your ambitions — not against them.</p>
+          <div class="tags" style="justify-content: center; display: flex; flex-wrap: wrap; gap: 8px;">
+            <span class="tag">MVP Build</span> <span class="tag">Cloud Native</span> <span class="tag">Scalable
+              Architecture</span>
+          </div>
+        </div>
+        <!-- 3 -->
+        <div class="industry-card animate-on-scroll">
+          <div class="industry-icon"><i data-lucide="building-2"></i></div>
+          <h3>Small & Mid-Size Business</h3>
+          <p>Enterprise-grade thinking scaled to your budget and timeline. Whether you need a new system or help
+            modernizing an existing one, we bring the right expertise.</p>
+          <div class="tags" style="justify-content: center; display: flex; flex-wrap: wrap; gap: 8px;">
+            <span class="tag">Digital Transformation</span> <span class="tag">System Modernization</span>
+          </div>
+        </div>
+        <!-- 4 -->
+        <div class="industry-card animate-on-scroll">
+          <div class="industry-icon"><i data-lucide="network"></i></div>
+          <h3>Enterprise & Large Organizations</h3>
+          <p>Complex environments with high stakes require experienced hands. We've architected solutions for major
+            transit authorities and provincial health agencies.</p>
+          <div class="tags" style="justify-content: center; display: flex; flex-wrap: wrap; gap: 8px;">
+            <span class="tag">TOGAF</span> <span class="tag">Governance</span> <span class="tag">Architecture</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Team -->
+  <section id="team" class="main-pad">
+    <div class="section-inner">
+      <div class="section-header animate-on-scroll">
+        <p class="eyebrow">THE TEAM</p>
+        <h2>Senior Expertise.<br>No Layers of Bureaucracy.</h2>
+        <p class="subtext">AGD Analytics is a focused, senior team. When you work with us, you deal directly with the
+          people who
+          have designed and delivered enterprise solutions at scale.</p>
+      </div>
+
+      <div class="team-grid">
+        <!-- Andrew -->
+        <div class="card-base team-card animate-on-scroll">
+          <div class="team-photo">
+            <img src="/assets/team-andrew-gaca-portrait.jpeg" alt="Andrew Gaca" loading="lazy">
+          </div>
+          <div>
+            <h3>Andrew Gaca, M.Sc., TOGAF</h3>
+            <p class="team-title">Co-Founder & Solutions Architect</p>
+            <p class="team-bio">With over 24 years of enterprise IT experience across healthcare, transit, and aviation,
+              Andrew leads technical strategy and architecture at AGD Analytics. He has designed and delivered complex
+              solutions
+              for eHealth Saskatchewan, Metrolinx, and the Greater Toronto Airports Authority — and brings that same
+              depth directly to every AGD Analytics client engagement.</p>
+            <div class="tags">
+              <span class="tag">TOGAF Certified</span>
+              <span class="tag">Azure Solutions Architect</span>
+              <span class="tag">M.Sc. — University of Toronto</span>
+              <span class="tag">24+ Years Experience</span>
+              <span class="tag">Machine Learning & Deep Learning</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Monika -->
+        <div class="card-base team-card animate-on-scroll">
+          <div class="team-photo">
+            <img src="/assets/team-monika-rudiak-portrait.png?v=2" alt="Monika Rudiak" loading="lazy">
+          </div>
+          <div>
+            <h3>Monika Rudiak</h3>
+            <p class="team-title">Co-Founder & Head of Operations</p>
+            <p class="team-bio">Monika keeps AGD Analytics running smoothly — managing day-to-day operations, client
+              coordination,
+              and the organizational backbone that lets the technical team focus on delivering great work. Her attention
+              to detail and commitment to client experience ensures every engagement runs on time and on point.</p>
+            <div class="tags">
+              <span class="tag">Operations & Administration</span>
+              <span class="tag">Client Coordination</span>
+              <span class="tag">Project Support</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Process -->
+  <section id="process" class="main-pad">
+    <div class="section-inner">
+      <div class="section-header animate-on-scroll">
+        <p class="eyebrow">HOW WE WORK</p>
+        <h2>How We Work</h2>
+        <p class="subtext">A clear, proven process from first conversation to final delivery.</p>
+      </div>
+
+      <div class="process-steps animate-on-scroll">
+        <div class="process-step">
+          <div class="step-number">01</div>
+          <div class="step-icon"><i data-lucide="search"></i></div>
+          <h3>We Listen First</h3>
+          <p>We begin with a deep-dive into your current state, business goals, constraints, and opportunities.</p>
+        </div>
+        <div class="process-connector"></div>
+        <div class="process-step">
+          <div class="step-number">02</div>
+          <div class="step-icon"><i data-lucide="layout-template"></i></div>
+          <h3>We Design the Right Solution</h3>
+          <p>We produce a detailed architectural blueprint — validated against enterprise standards and stress-tested.
+          </p>
+        </div>
+        <div class="process-connector"></div>
+        <div class="process-step">
+          <div class="step-number">03</div>
+          <div class="step-icon"><i data-lucide="rocket"></i></div>
+          <h3>We Build With Precision</h3>
+          <p>Whether it's consulting documents, a full product build, or a complex integration — we deliver on time, on
+            spec.</p>
+        </div>
+        <div class="process-connector"></div>
+        <div class="process-step">
+          <div class="step-number">04</div>
+          <div class="step-icon"><i data-lucide="refresh-cw"></i></div>
+          <h3>We Grow With You</h3>
+          <p>Technology evolves. We maintain long-term relationships to ensure your systems stay current and scalable.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="main-pad">
+    <div class="section-inner">
+      <div class="section-header animate-on-scroll">
+        <p class="eyebrow">SELECTED PROJECTS</p>
+        <h2>Selected Projects</h2>
+        <p class="subtext">A sample of what we've designed and delivered.</p>
+      </div>
+
+      <div class="projects-grid">
+        <!-- 1 -->
+        <div class="project-card project-card--ai animate-on-scroll">
+          <div class="project-image">
+            <img src="/assets/project-ai-financial-analytics.png" alt="AI Financial Analytics" loading="lazy">
+            <div class="project-overlay">
+              <span>View Project →</span>
+            </div>
+          </div>
+          <div class="project-content">
+            <span class="project-label project-label--cyan">AI · Machine Learning</span>
+            <h3>Data Driven Business Simulations to Explore Probable Outcomes</h3>
+            <p>Designed and built a cloud-based analytical platform using Azure Data Factory and REST APIs to ingest,
+              process, and analyze financial market data. A showcase of applying ML and data science to real-time
+              financial signals.</p>
+            <div class="tags">
+              <span class="tag">Azure Data Factory</span> <span class="tag">REST APIs</span> <span
+                class="tag">Python</span> <span class="tag">ML</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2 -->
+        <div class="project-card animate-on-scroll">
+          <div class="project-image">
+            <img src="/assets/project-ehealth-healthcare-systems.png" alt="Healthcare Systems" loading="lazy">
+            <div class="project-overlay">
+              <span>View Project →</span>
+            </div>
+          </div>
+          <div class="project-content">
+            <span class="project-label project-label--blue">Healthcare IT</span>
+            <h3>Provincial Lab, Imaging & Pharmacy Architecture</h3>
+            <p>Designed end-to-end solution architectures for multiple concurrent healthcare IT programs — including RIS
+              upgrades, lab system migrations, and mobile mammography bus renewal.</p>
+            <div class="tags">
+              <span class="tag">HL7</span> <span class="tag">DICOM</span> <span class="tag">Site-to-Site VPN</span>
+              <span class="tag">F5</span> <span class="tag">Citrix</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3 -->
+        <div class="project-card animate-on-scroll">
+          <div class="project-image">
+            <img src="/assets/project-metrolinx-transit-transformation.png" alt="Transit Transformation" loading="lazy">
+            <div class="project-overlay">
+              <span>View Project →</span>
+            </div>
+          </div>
+          <div class="project-content">
+            <span class="project-label project-label--blue">Enterprise · ~$150M Program</span>
+            <h3>AssetLinx Enterprise Asset Management</h3>
+            <p>Solution Architect and PM on a large-scale digital transformation — designing infrastructure, cloud
+              integrations, REST APIs, and multi-datacenter architecture for one of Canada's largest transit agencies.
+            </p>
+            <div class="tags">
+              <span class="tag">Azure</span> <span class="tag">Infor EAM</span> <span class="tag">IoT</span> <span
+                class="tag">Data Lake</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4 -->
+        <div class="project-card animate-on-scroll">
+          <div class="project-image">
+            <img src="/assets/project-gtaa-airport-systems.png" alt="Airport Systems" loading="lazy">
+            <div class="project-overlay">
+              <span>View Project →</span>
+            </div>
+          </div>
+          <div class="project-content">
+            <span class="project-label project-label--blue">Aviation · 12 Years</span>
+            <h3>Custom EAM & Data Warehouse</h3>
+            <p>Architected and led development of a custom Enterprise Asset Management system and a full Data
+              Warehousing solution for the Greater Toronto Airports Authority — including GIS, SCADA/IoT, and
+              multi-system integrations.</p>
+            <div class="tags">
+              <span class="tag">Oracle</span> <span class="tag">.NET</span> <span class="tag">IBM MQ</span> <span
+                class="tag">SOA</span> <span class="tag">ETL</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="main-pad">
+    <div class="contact-bg">
+      <img src="/assets/contact-section-bg.png" alt="" loading="lazy">
+    </div>
+    <div class="section-inner contact-layout">
+      <div class="section-header animate-on-scroll">
+        <p class="eyebrow">LET'S TALK</p>
+        <h2>Ready to Build Something Great?</h2>
+        <p class="subtext">Whether you're starting from scratch, scaling fast, or untangling a complex system — AGD
+          Analytics is
+          ready to help. Tell us what you're working on.</p>
+      </div>
+
+      <form class="contact-form animate-on-scroll" action="#" method="POST">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name" required>
+          </div>
+          <div class="form-group">
+            <label for="company">Company</label>
+            <input type="text" id="company" name="company" placeholder="Your company">
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="you@company.com" required>
+        </div>
+        <div class="form-group">
+          <label for="service">What are you looking for?</label>
+          <select id="service" name="service">
+            <option value="">Select a service...</option>
+            <option>AI & Machine Learning</option>
+            <option>Consulting & Architecture</option>
+            <option>Product Build</option>
+            <option>Systems Integration</option>
+            <option>Not Sure Yet</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="message">Tell us about your project</label>
+          <textarea id="message" name="message" rows="5" placeholder="Describe what you're working on..."></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary btn-full">Send Message →</button>
+      </form>
+
+      <div class="contact-details animate-on-scroll">
+        <a href="mailto:agdanalytics@gmail.com" class="contact-detail">
+          <i data-lucide="mail"></i> agdanalytics@gmail.com
+        </a>
+        <span class="contact-detail">
+          <i data-lucide="map-pin"></i> Mississauga, ON · Remote-Friendly
+        </span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="footer">
+    <div class="footer-inner">
+      <div class="footer-col footer-col--brand">
+        <a class="nav-logo" href="/">
+          <img src="/assets/agd-logo-mark.jpg" width="28" height="28" alt="AGD Analytics">
+          <span>AGD Analytics</span>
+        </a>
+        <p class="footer-tagline">Enterprise IT. Built to Scale.</p>
+        <div class="footer-socials">
+          <a href="#" aria-label="LinkedIn"><i data-lucide="linkedin"></i></a>
+          <a href="#" aria-label="GitHub"><i data-lucide="github"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#ai-spotlight">AI & Machine Learning</a></li>
+          <li><a href="#service-deepdives">Consulting & Architecture</a></li>
+          <li><a href="#service-deepdives">Product Design & Build</a></li>
+          <li><a href="#service-deepdives">Systems Integration</a></li>
+          <li><a href="#industries">Healthcare IT</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#team">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#process">Process</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:agdanalytics@gmail.com">agdanalytics@gmail.com</a></li>
+          <li>Mississauga, ON</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 AGD Analytics CORP. All rights reserved.</p>
+      <div class="footer-legal">
+        <a href="/privacy">Privacy Policy</a>
+        <span>·</span>
+        <a href="/terms">Terms of Service</a>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/main.ts"></script>
+</body>
+
+</html>
