@@ -270,7 +270,7 @@ Add these in `<script type="application/ld+json">` tags in the HTML `<head>`.
   "name": "AGD Analytics CORP.",
   "alternateName": "AGD",
   "url": "https://agdanalytics.ca",
-  "logo": "https://agdanalytics.ca/assets/logo/agd-logo-mark.png",
+  "logo": "https://agdanalytics.ca/assets/AGD-new-logo.png",
   "description": "AGD partners with startups, healthcare organizations, and enterprises to design, build, and evolve AI-powered and enterprise IT solutions.",
   "email": "agdanalytics@gmail.com",
   "address": {
